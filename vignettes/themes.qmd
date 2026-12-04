@@ -514,3 +514,33 @@ ggplot(weird, aes(x = x, y = y, colour = feeling)) +
 ## Fonts
 
 The themes use title fonts that ship with macOS and fall back to `"sans"` when a font isn't found: American Typewriter, Andale Mono, Apple Chancery, Arial Black, Arial Rounded, Baskerville, Big Caslon, Bradley Hand, Chalkboard, Chalkduster, Cochin, Comic Sans MS, Copperplate, Courier New, Didot, DIN Condensed, Gill Sans, Impact, Krungthep, Luminari, Marion, Marker Felt, Noteworthy, Optima, Rockwell, SignPainter, Silom, Skia, Snell Roundhand, Superclarendon, Tahoma, Times New Roman, Trebuchet MS, and Verdana.
+
+## Call stack
+
+The trees below come from [`stackcallr`](https://mjfrigaard.github.io/stackcallr/). `call_tree_dir()` parses the files in `R/` without running them.
+
+Each theme picks its fonts in its default arguments, so `include_defaults = TRUE` shows the font helper. `register_font()` adds a macOS font with `sysfonts::font_add()` and returns `"sans"` when the font files are missing:
+
+```{r}
+#| label: call-stack-asmr
+#| eval: !expr requireNamespace("stackcallr", quietly = TRUE)
+#| collapse: false
+#| comment: ""
+stackcallr::call_tree_dir("../R",
+  root = "theme_asmr",
+  include_defaults = TRUE,
+  include_ns = "sysfonts"
+)
+```
+
+The rest of each theme is `ggplot2` code. Set `include_ns = "ggplot2"` to show those calls in `theme_vaporwave()`:
+
+```{r}
+#| label: call-stack-vaporwave
+#| eval: !expr requireNamespace("stackcallr", quietly = TRUE)
+#| collapse: false
+#| comment: ""
+stackcallr::call_tree_dir("../R", root = "theme_vaporwave", include_ns = "ggplot2")
+```
+
+The other themes follow the same pattern.
