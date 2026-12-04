@@ -903,3 +903,51 @@ Copperplate, Courier New, Didot, DIN Condensed, Gill Sans, Impact,
 Krungthep, Luminari, Marion, Marker Felt, Noteworthy, Optima, Rockwell,
 SignPainter, Silom, Skia, Snell Roundhand, Superclarendon, Tahoma, Times
 New Roman, Trebuchet MS, and Verdana.
+
+## Call stack
+
+The trees below come from
+[`stackcallr`](https://mjfrigaard.github.io/stackcallr/).
+`call_tree_dir()` parses the files in `R/` without running them.
+
+Each theme picks its fonts in its default arguments, so
+`include_defaults = TRUE` shows the font helper. `register_font()` adds
+a macOS font with
+[`sysfonts::font_add()`](https://rdrr.io/pkg/sysfonts/man/font_add.html)
+and returns `"sans"` when the font files are missing:
+
+``` r
+
+stackcallr::call_tree_dir("../R",
+  root = "theme_asmr",
+  include_defaults = TRUE,
+  include_ns = "sysfonts"
+)
+```
+
+    █─theme_asmr
+    └─█─register_font
+      └─font_add
+
+The rest of each theme is `ggplot2` code. Set `include_ns = "ggplot2"`
+to show those calls in
+[`theme_vaporwave()`](https://mjfrigaard.github.io/ggzoomer/reference/theme_vaporwave.md):
+
+``` r
+
+stackcallr::call_tree_dir("../R", root = "theme_vaporwave", include_ns = "ggplot2")
+```
+
+    █─theme_vaporwave
+    ├─theme_bw
+    └─█─theme
+      ├─█─element_text
+      │ ├─rel
+      │ └─margin
+      ├─element_rect
+      ├─margin
+      ├─element_blank
+      ├─element_line
+      └─element_geom
+
+The other themes follow the same pattern.

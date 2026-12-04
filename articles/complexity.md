@@ -41,15 +41,15 @@ file near the top is dense; a long one is a candidate to split.
 | File                 | Code | Comments | Complexity | DRYness |
 |:---------------------|-----:|---------:|-----------:|--------:|
 | register_font.R      |   16 |        2 |          6 |    0.89 |
-| theme_egirl.R        |   74 |       39 |          0 |    0.90 |
 | theme_darkacademia.R |   74 |       37 |          0 |    0.90 |
+| theme_egirl.R        |   74 |       39 |          0 |    0.90 |
 | theme_digicam.R      |   74 |       38 |          0 |    0.90 |
-| theme_asmr.R         |   74 |       42 |          0 |    0.90 |
 | theme_doomscroll.R   |   74 |       37 |          0 |    0.89 |
+| theme_asmr.R         |   74 |       42 |          0 |    0.90 |
 | theme_ledstrip.R     |   74 |       37 |          0 |    0.89 |
 | theme_indiesleaze.R  |   74 |       37 |          0 |    0.89 |
 | theme_goblincore.R   |   74 |       38 |          0 |    0.90 |
-| theme_slime.R        |   54 |       34 |          0 |    0.91 |
+| theme_weirdcore.R    |   54 |       34 |          0 |    0.91 |
 
 ## Untested functions
 

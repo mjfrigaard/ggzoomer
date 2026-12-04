@@ -710,6 +710,42 @@
 </section><section class="level2"><h2 id="fonts">Fonts<a class="anchor" aria-label="anchor" href="#fonts"></a>
 </h2>
 <p>The themes use title fonts that ship with macOS and fall back to <code>"sans"</code> when a font isn’t found: American Typewriter, Andale Mono, Apple Chancery, Arial Black, Arial Rounded, Baskerville, Big Caslon, Bradley Hand, Chalkboard, Chalkduster, Cochin, Comic Sans MS, Copperplate, Courier New, Didot, DIN Condensed, Gill Sans, Impact, Krungthep, Luminari, Marion, Marker Felt, Noteworthy, Optima, Rockwell, SignPainter, Silom, Skia, Snell Roundhand, Superclarendon, Tahoma, Times New Roman, Trebuchet MS, and Verdana.</p>
+</section><section class="level2"><h2 id="call-stack">Call stack<a class="anchor" aria-label="anchor" href="#call-stack"></a>
+</h2>
+<p>The trees below come from <a href="https://mjfrigaard.github.io/stackcallr/" class="external-link"><code>stackcallr</code></a>. <code>call_tree_dir()</code> parses the files in <code>R/</code> without running them.</p>
+<p>Each theme picks its fonts in its default arguments, so <code>include_defaults = TRUE</code> shows the font helper. <code>register_font()</code> adds a macOS font with <code><a href="https://rdrr.io/pkg/sysfonts/man/font_add.html" class="external-link">sysfonts::font_add()</a></code> and returns <code>"sans"</code> when the font files are missing:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb32"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu">stackcallr</span><span class="fu">::</span><span class="fu"><a href="https://mjfrigaard.github.io/stackcallr/reference/call_tree_dir.html" class="external-link">call_tree_dir</a></span><span class="op">(</span><span class="st">"../R"</span>,</span>
+<span>  root <span class="op">=</span> <span class="st">"theme_asmr"</span>,</span>
+<span>  include_defaults <span class="op">=</span> <span class="cn">TRUE</span>,</span>
+<span>  include_ns <span class="op">=</span> <span class="st">"sysfonts"</span></span>
+<span><span class="op">)</span></span></code></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>█─theme_asmr
+└─█─register_font
+  └─font_add</code></pre>
+</div>
+</div>
+<p>The rest of each theme is <code>ggplot2</code> code. Set <code>include_ns = "ggplot2"</code> to show those calls in <code><a href="../reference/theme_vaporwave.html">theme_vaporwave()</a></code>:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb34"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu">stackcallr</span><span class="fu">::</span><span class="fu"><a href="https://mjfrigaard.github.io/stackcallr/reference/call_tree_dir.html" class="external-link">call_tree_dir</a></span><span class="op">(</span><span class="st">"../R"</span>, root <span class="op">=</span> <span class="st">"theme_vaporwave"</span>, include_ns <span class="op">=</span> <span class="st">"ggplot2"</span><span class="op">)</span></span></code></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>█─theme_vaporwave
+├─theme_bw
+└─█─theme
+  ├─█─element_text
+  │ ├─rel
+  │ └─margin
+  ├─element_rect
+  ├─margin
+  ├─element_blank
+  ├─element_line
+  └─element_geom</code></pre>
+</div>
+</div>
+<p>The other themes follow the same pattern.</p>
 </section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
