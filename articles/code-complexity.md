@@ -51,28 +51,28 @@ exist before it registers the family or falls back to `sans`.
 | File | Code | Comments | Complexity | Complexity per 100 lines | DRYness |
 |:---|---:|---:|---:|---:|---:|
 | register_font.R | 16 | 2 | 6 | 37.5 | 0.89 |
-| theme_ledstrip.R | 74 | 37 | 0 | 0.0 | 0.89 |
+| theme_egirl.R | 74 | 39 | 0 | 0.0 | 0.90 |
+| theme_darkacademia.R | 74 | 37 | 0 | 0.0 | 0.90 |
 | theme_doomscroll.R | 74 | 37 | 0 | 0.0 | 0.89 |
 | theme_asmr.R | 74 | 42 | 0 | 0.0 | 0.90 |
-| theme_egirl.R | 74 | 39 | 0 | 0.0 | 0.90 |
-| theme_indiesleaze.R | 74 | 37 | 0 | 0.0 | 0.89 |
-| theme_darkacademia.R | 74 | 37 | 0 | 0.0 | 0.90 |
-| theme_goblincore.R | 74 | 38 | 0 | 0.0 | 0.90 |
 | theme_digicam.R | 74 | 38 | 0 | 0.0 | 0.90 |
-| theme_liminal.R | 54 | 35 | 0 | 0.0 | 0.91 |
-| theme_boba.R | 54 | 32 | 0 | 0.0 | 0.91 |
-| theme_weirdcore.R | 54 | 34 | 0 | 0.0 | 0.91 |
-| theme_tumbler.R | 54 | 35 | 0 | 0.0 | 0.91 |
-| theme_cottagecore.R | 54 | 35 | 0 | 0.0 | 0.91 |
-| theme_gorpcore.R | 54 | 34 | 0 | 0.0 | 0.91 |
+| theme_indiesleaze.R | 74 | 37 | 0 | 0.0 | 0.89 |
+| theme_ledstrip.R | 74 | 37 | 0 | 0.0 | 0.89 |
+| theme_goblincore.R | 74 | 38 | 0 | 0.0 | 0.90 |
 | theme_slime.R | 54 | 34 | 0 | 0.0 | 0.91 |
-| theme_vinyl.R | 54 | 34 | 0 | 0.0 | 0.91 |
+| theme_weirdcore.R | 54 | 34 | 0 | 0.0 | 0.91 |
 | theme_coquette.R | 54 | 35 | 0 | 0.0 | 0.91 |
-| theme_kidcore.R | 54 | 34 | 0 | 0.0 | 0.91 |
-| theme_vaporwave.R | 54 | 34 | 0 | 0.0 | 0.91 |
+| theme_boba.R | 54 | 32 | 0 | 0.0 | 0.91 |
 | theme_cleangirl.R | 54 | 36 | 0 | 0.0 | 0.91 |
+| theme_liminal.R | 54 | 35 | 0 | 0.0 | 0.91 |
+| theme_vinyl.R | 54 | 34 | 0 | 0.0 | 0.91 |
+| theme_vaporwave.R | 54 | 34 | 0 | 0.0 | 0.91 |
 | theme_frog.R | 54 | 34 | 0 | 0.0 | 0.91 |
 | theme_coastal.R | 54 | 34 | 0 | 0.0 | 0.91 |
+| theme_kidcore.R | 54 | 34 | 0 | 0.0 | 0.91 |
+| theme_gorpcore.R | 54 | 34 | 0 | 0.0 | 0.91 |
+| theme_tumbler.R | 54 | 35 | 0 | 0.0 | 0.91 |
+| theme_cottagecore.R | 54 | 35 | 0 | 0.0 | 0.91 |
 
 ## Untested functions
 
