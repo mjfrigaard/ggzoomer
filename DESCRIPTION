@@ -16,13 +16,16 @@ Imports:
     ggplot2 (>= 4.0.0),
     sysfonts
 Suggests:
+    covr,
+    glockr,
     knitr,
     quarto,
     showtext,
     stackcallr,
     testthat (>= 3.0.0)
-Remotes:
-    mjfrigaard/stackcallr
+Remotes: 
+    mjfrigaard/stackcallr,
+    mjfrigaard/glockr
 VignetteBuilder: quarto
 Config/testthat/edition: 3
 URL: https://mjfrigaard.github.io/ggzoomer/, https://github.com/mjfrigaard/ggzoomer
